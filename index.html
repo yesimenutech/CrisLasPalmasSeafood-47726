@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cris Las Palmas Seafood | Auténticos Mariscos</title>
+    
+    <!-- SEO Optimization -->
+    <meta name="description" content="Cris Las Palmas Seafood - Auténticos Mariscos y Seafood. Disfruta de los sabores vibrantes del mar con nuestra rica tradición culinaria.">
+    <meta name="keywords" content="Cris Las Palmas, Seafood, Mariscos, Mexican Seafood, Oakland, Fresh Seafood, Camarones, Pescado, Ceviche">
+    <link rel="canonical" href="https://fridascaliforniagrill.online/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fridascaliforniagrill.online/">
+    <meta property="og:title" content="Cris Las Palmas Seafood | Authentic Mexican Seafood">
+    <meta property="og:description" content="Vibrant and authentic Mexican seafood, crafted with care and rich culinary tradition.">
+    <meta property="og:image" content="https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621027/CrisLasPalmasLOGO_ywgbum.png">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://fridascaliforniagrill.online/">
+    <meta name="twitter:title" content="Cris Las Palmas Seafood">
+    <meta name="twitter:description" content="Vibrant and authentic Mexican seafood in Oakland.">
+    <meta name="twitter:image" content="https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621027/CrisLasPalmasLOGO_ywgbum.png">
+
+    <link rel="icon" id="favicon" type="image/png" href="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_250/v1781621027/CrisLasPalmasLOGO_ywgbum.png">
+    
+    <!-- Typography: Cormorant Garamond for elegant seafood vibe, Montserrat for clean reading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS Variables - 100% Seafood/Mariscos Identity */
+        :root {
+            --color-ocean-deep: #001f3f;   /* Azul marino profundo */
+            --color-ocean-main: #005b96;   /* Azul agua/mar */
+            --color-ocean-light: #b3cde0;  /* Brisa marina */
+            --color-coral: #ff6b35;        /* Naranja coral/camarón */
+            --color-coral-hover: #e85d22;
+            --color-sand: #f9f6f0;         /* Arena de playa */
+            --color-text-dark: #001f3f;
+            --color-text-light: #4a6572;
+            --color-white: #ffffff;
+            
+            --font-serif: 'Cormorant Garamond', Georgia, serif;
+            --font-sans: 'Montserrat', Arial, sans-serif;
+            
+            --radius-organic-1: 43% 57% 41% 59% / 46% 51% 49% 54%;
+            --radius-organic-2: 56% 44% 63% 37% / 46% 57% 43% 54%;
+            
+            --shadow-float: 0 15px 35px rgba(0, 31, 63, 0.2);
+            --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        /* Reset and Base Styles */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.7;
+            color: var(--color-text-dark);
+            background-color: var(--color-sand);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        /* Seafood Textures & Patterns */
+        .pattern-fish-scales {
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 20.5V18H0v-2h20v-2H0v-2h20v-2H0V8h20V6H0V4h20V2H0V0h22v20h2V0h2v20h2V0h2v20h2V0h2v20h2V0h2v20h2v2H20v-1.5zM0 20h2v20H0V20zm4 0h2v20H4V20zm4 0h2v20H8V20zm4 0h2v20h-2V20zm4 0h2v20h-2V20zm4 4v-2h20v2H20zm0 4v-2h20v2H20zm0 4v-2h20v2H20zm0 4v-2h20v2H20z' fill='%23005b96' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        /* Ocean Waves Decor */
+        .wave-bottom {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            z-index: 2;
+        }
+        .wave-bottom svg {
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 60px;
+        }
+        
+        .wave-top {
+            position: absolute;
+            top: -1px;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            z-index: 2;
+            transform: rotate(180deg);
+        }
+        .wave-top svg {
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 60px;
+        }
+
+        /* Navbar - Glassmorphism Nautical */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 15px 0;
+            border-bottom: 2px solid var(--color-coral);
+            transition: var(--transition);
+        }
+
+        .navbar.scrolled {
+            padding: 10px 0;
+            box-shadow: 0 4px 20px rgba(0, 31, 63, 0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar-brand {
+            font-family: var(--font-serif);
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--color-ocean-main);
+            letter-spacing: 1px;
+            font-style: italic;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .nav-link {
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--color-ocean-deep);
+            letter-spacing: 1.5px;
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '〰';
+            position: absolute;
+            width: 100%;
+            bottom: -15px;
+            left: 0;
+            color: var(--color-coral);
+            font-size: 18px;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after, .nav-link.active::after {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Language Switcher UI */
+        .lang-switch {
+            display: flex;
+            align-items: center;
+            background: var(--color-ocean-light);
+            border-radius: 20px;
+            padding: 3px;
+        }
+
+        .lang-switch span {
+            font-size: 12px;
+            padding: 4px 10px;
+            border-radius: 15px;
+            transition: var(--transition);
+            color: var(--color-ocean-deep) !important;
+            font-weight: 600;
+        }
+
+        .lang-switch span.active-lang {
+            background: var(--color-ocean-deep);
+            color: var(--color-white) !important;
+        }
+
+        .navbar-toggler {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 5px;
+            z-index: 1001;
+        }
+
+        .toggler-icon {
+            width: 28px;
+            height: 2px;
+            background-color: var(--color-ocean-main);
+            transition: var(--transition);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 90vh;
+            min-height: 650px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: url('https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1200/v1777151404/yiebnrm6l10wizbcdbp2.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            /* Profundidad oceánica */
+            background: radial-gradient(circle at center, rgba(0, 91, 150, 0.4) 0%, rgba(0, 31, 63, 0.85) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            color: var(--color-white);
+            padding: 0 20px;
+            max-width: 900px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero-logo-container {
+            margin-bottom: 30px;
+        }
+
+        .hero-logo {
+            max-height: 200px;
+            width: auto;
+            display: block;
+            margin: 0 auto;
+            filter: drop-shadow(0px 15px 25px rgba(0,0,0,0.5));
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .hero-address {
+            font-family: var(--font-serif);
+            font-size: 18px;
+            font-weight: 500;
+            color: var(--color-sand);
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            letter-spacing: 1px;
+        }
+        
+        .hero-address svg {
+            width: 22px;
+            height: 22px;
+            fill: var(--color-coral);
+        }
+
+        /* Section Titles */
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--color-ocean-deep);
+            margin-bottom: 10px;
+            line-height: 1.2;
+            font-style: italic;
+        }
+
+        .section-title.centered {
+            text-align: center;
+        }
+
+        .section-subtitle-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .section-subtitle-container.centered {
+            justify-content: center;
+        }
+
+        .line-small {
+            width: 50px;
+            height: 2px;
+            background-color: var(--color-coral);
+            position: relative;
+        }
+        
+        .line-small::after {
+            content: '';
+            position: absolute;
+            top: -3px;
+            right: -8px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: var(--color-ocean-main);
+        }
+
+        .section-subtitle {
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--color-ocean-main);
+        }
+
+        /* About Section */
+        .about-section {
+            padding: 100px 0;
+            background-color: var(--color-sand);
+            position: relative;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-text p {
+            color: var(--color-text-light);
+            margin-bottom: 20px;
+            font-size: 17px;
+        }
+
+        .about-text p:first-of-type {
+            font-size: 20px;
+            font-family: var(--font-serif);
+            font-style: italic;
+            color: var(--color-ocean-main);
+            border-left: 4px solid var(--color-coral);
+            padding-left: 20px;
+        }
+
+        .about-images {
+            position: relative;
+            height: 550px;
+        }
+
+        .about-image {
+            position: absolute;
+            width: 75%;
+            height: auto;
+            box-shadow: var(--shadow-float);
+            transition: var(--transition);
+        }
+
+        .about-images img:nth-child(1) {
+            top: 0;
+            left: 0;
+            z-index: 2;
+            border-radius: var(--radius-organic-1);
+            border: 6px solid var(--color-white);
+            animation: float 7s ease-in-out infinite alternate;
+        }
+
+        .about-images img:nth-child(2) {
+            bottom: 20px;
+            right: 0;
+            z-index: 1;
+            border-radius: var(--radius-organic-2);
+            border: 6px solid var(--color-ocean-light);
+            animation: float 6s ease-in-out infinite alternate-reverse;
+        }
+
+        /* Gallery Section - Deep Sea Vibe */
+        .gallery-section {
+            padding: 120px 0;
+            background-color: var(--color-ocean-deep);
+            color: var(--color-white);
+            position: relative;
+        }
+
+        .gallery-section .section-title {
+            color: var(--color-white);
+        }
+
+        .gallery-section .section-subtitle {
+            color: var(--color-ocean-light);
+        }
+
+        #gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 60px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            aspect-ratio: 1 / 1;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.1) rotate(2deg);
+        }
+
+        .gallery-item::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to top, rgba(0, 31, 63, 0.8), transparent);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover::after {
+            opacity: 1;
+        }
+
+        /* Info Section */
+        .info-section {
+            padding: 120px 0;
+            background-color: var(--color-sand);
+            position: relative;
+        }
+
+        .info-box {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--color-white);
+            padding: 70px 50px;
+            box-shadow: var(--shadow-float);
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(0, 91, 150, 0.1);
+        }
+
+        /* Subtle Anchor Watermark */
+        .info-box::after {
+            content: '⚓';
+            position: absolute;
+            font-size: 300px;
+            color: rgba(0, 91, 150, 0.03);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 50px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .info-item {
+            padding: 30px 20px;
+            border-radius: 15px;
+            background: var(--color-sand);
+            transition: var(--transition);
+            border-bottom: 3px solid transparent;
+        }
+
+        .info-item:hover {
+            transform: translateY(-10px);
+            background: var(--color-white);
+            box-shadow: 0 10px 25px rgba(0, 91, 150, 0.1);
+            border-bottom: 3px solid var(--color-coral);
+        }
+
+        .info-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 20px;
+            background: var(--color-ocean-main);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-white);
+        }
+        
+        .info-icon svg {
+            width: 28px;
+            height: 28px;
+            fill: currentColor;
+        }
+
+        .info-item h4 {
+            font-family: var(--font-serif);
+            font-size: 24px;
+            color: var(--color-ocean-deep);
+            margin-bottom: 15px;
+        }
+
+        .info-item p {
+            color: var(--color-text-light);
+            font-size: 15px;
+            line-height: 1.8;
+            font-weight: 500;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: #001224; /* Extremo profundo */
+            padding: 80px 0 30px;
+            color: var(--color-ocean-light);
+            position: relative;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 60px;
+            max-width: 900px;
+            margin: 0 auto 50px;
+        }
+
+        .footer-title {
+            font-family: var(--font-serif);
+            font-size: 28px;
+            color: var(--color-white);
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 15px;
+            font-style: italic;
+        }
+
+        .footer-title::after {
+            content: '〰〰';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            color: var(--color-coral);
+            font-size: 14px;
+            letter-spacing: 2px;
+        }
+
+        .footer-col p {
+            font-size: 15px;
+            line-height: 2;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+        
+        .footer-col p svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--color-coral);
+            flex-shrink: 0;
+            margin-top: 5px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+            color: var(--color-white);
+            transition: var(--transition);
+        }
+
+        .social-icons a:hover {
+            background: var(--color-coral);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 14px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 30px;
+            color: rgba(179, 205, 224, 0.5);
+        }
+
+        .copyright a {
+            color: var(--color-coral);
+            font-weight: 600;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+            .about-images {
+                order: -1;
+                height: 450px;
+                max-width: 600px;
+                margin: 0 auto;
+            }
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+            .footer-title::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            .footer-col {
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .footer-col p {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar-toggler {
+                display: flex;
+            }
+            .nav-menu {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                background-color: rgba(255, 255, 255, 0.98);
+                padding: 30px 20px;
+                gap: 25px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+                border-bottom: 3px solid var(--color-coral);
+            }
+            .nav-menu.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            .nav-link::after {
+                display: none;
+            }
+            .lang-switch {
+                margin-top: 10px;
+            }
+            .section-title {
+                font-size: 36px;
+            }
+            .info-box {
+                padding: 40px 20px;
+            }
+            #gallery-container {
+                grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+                gap: 15px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: var(--color-ocean-deep); }
+        ::-webkit-scrollbar-thumb { background: var(--color-ocean-main); border-radius: 5px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--color-coral); }
+    </style>
+
+    <script>
+        window.MENU_TECH_STATE = {
+            "lang":"en",
+            "showReservations":false,
+            "showAbout":true,
+            "showPromo":false,
+            "showGallery":true,
+            "showCatering":false,
+            "showInfo":true,
+            "showDelivery":false,
+            "cuid":"8a35d23f-0b61-4f7c-a9f1-32344752595c",
+            "ruid":"2007888a-2f8c-4495-ba7d-cc0f50cd070a",
+            "title":"Cris Las Palmas Seafood",
+            "logoImg":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621027/CrisLasPalmasLOGO_ywgbum.png",
+            "heroAddress":"6215 International Blvd, Oakland, CA 94621",
+            "heroImg":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621812/IMG-20260511-WA0074_qqxce9.jpg",
+            "aboutImg1":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621844/IMG-20260430-WA0076_bstcbv.jpg",
+            "aboutImg2":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621846/IMG-20260430-WA0080_ugft5z.jpg",
+            "promoBg":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1777151404/yiebnrm6l10wizbcdbp2.jpg",
+            "cateringBg":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1777151404/yiebnrm6l10wizbcdbp2.jpg",
+            "deliveryImg":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1777151404/yiebnrm6l10wizbcdbp2.jpg",
+            "gallery":[
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621859/IMG-20260511-WA0074_nm81ra.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621860/IMG-20260511-WA0073_suemm0.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621861/IMG-20260430-WA0078_rw0pls.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621862/IMG-20260427-WA0049_h3id6j.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621862/IMG-20260427-WA0044_upbclw.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621863/IMG-20260427-WA0041_abqkhd.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621866/IMG-20260427-WA0039_wyxbnp.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621867/IMG-20260427-WA0040_jbcd7x.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621867/IMG-20260427-WA0042_olhjmu.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621868/IMG-20260427-WA0046_ff6t8q.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621868/IMG-20260427-WA0047_xnxqfc.jpg",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781621869/IMG-20260427-WA0037_o9ypc6.jpg"
+            ],
+            "contact":{
+                "phone":"(510) 636-1301",
+                "address":"6215 International Blvd, Oakland, CA 94621",
+                "hours":"Monday – Saturday: 11:00 AM – 9:00 PM\nSunday: 1:00 PM – 7:00 PM"
+            },
+            "socials":[
+                {"platform":"instagram","url":"https://www.instagram.com/crislaspalmasseafood/"},
+                {"platform":"facebook","url":"https://www.facebook.com/crislaspalmasseafood"}
+            ],
+            "paragraphs":{
+                "about":"At Cris Las Palmas Seafood, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied.\n\nThe secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.\n\nOur mission is to help you savor the moments that truly matter. Enjoy great food. Sip on a refreshing drink. And above all, unwind and feel at home. We sincerely appreciate your continued support and trust"
+            },
+            "titles":{
+                "about-title":"Cris Las Palmas Seafood",
+                "about-subtitle":"El Verdadero Sabor Del Mar",
+                "gallery-title":"Nuestros Platillos",
+                "gallery-subtitle":"Del Mar a tu Mesa",
+                "info-title":"Información",
+                "info-subtitle":"Visítanos"
+            },
+            "info":{
+                "hours":"Monday – Saturday: 11:00 AM – 9:00 PM\nSunday: 1:00 PM – 7:00 PM",
+                "phone":"(510) 636-1301",
+                "address":"6215 International Blvd, Oakland, CA 94621"
+            }
+        };
+    </script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="navbar-brand" id="nav-brand">Cris Las Palmas</a>
+            <button class="navbar-toggler" id="navbar-toggler" aria-label="Toggle navigation">
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active" data-es="Inicio" data-en="Home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about-section" class="nav-link" data-es="Nosotros" data-en="About Us">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery-section" class="nav-link" data-es="Mariscos" data-en="Seafood">Seafood</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#info-section" class="nav-link" data-es="Contacto" data-en="Contact">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <div class="lang-switch">
+                        <span id="lang-es" style="cursor: pointer;">ES</span>
+                        <span id="lang-en" class="active-lang" style="cursor: pointer;">EN</span>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-logo-container">
+                <img src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_400/v1781621027/CrisLasPalmasLOGO_ywgbum.png" id="hero-logo" alt="Cris Las Palmas Logo" class="hero-logo" width="250" height="250">
+            </div>
+            
+            <div class="hero-buttons">
+                <!-- 1. Script Motor Menutech -->
+                <script src="https://www.fbgcdn.com/embedder/js/ewm2.js"></script>
+                
+                <!-- 2. Librería Menutech -->
+                <script src="https://menutech.xyz/menutechUI.min.js"></script>
+                
+                <!-- 3. Botones Personalizados -->
+                <menutech-orders id="hero-orders" cuid="8a35d23f-0b61-4f7c-a9f1-32344752595c" ruid="2007888a-2f8c-4495-ba7d-cc0f50cd070a" background="#005b96" color="#ffffff" data-glf-cuid="8a35d23f-0b61-4f7c-a9f1-32344752595c" data-glf-ruid="2007888a-2f8c-4495-ba7d-cc0f50cd070a">
+                </menutech-orders>
+
+                <div id="hero-reservations-wrapper" style="display: none;">
+                    <menutech-reservations id="hero-reservations" cuid="8a35d23f-0b61-4f7c-a9f1-32344752595c" ruid="2007888a-2f8c-4495-ba7d-cc0f50cd070a" background="#ff6b35" color="#ffffff" data-glf-cuid="8a35d23f-0b61-4f7c-a9f1-32344752595c" data-glf-ruid="2007888a-2f8c-4495-ba7d-cc0f50cd070a" data-glf-reservation="true">
+                    </menutech-reservations>
+                </div>
+
+                <!-- 4. Forzar vinculación -->
+                <script>
+                setTimeout(() => { if(window.glfBindButtons) window.glfBindButtons(); }, 1000);
+                </script>
+            </div>
+            
+            <p class="hero-address">
+                <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                <span id="hero-address">6215 International Blvd, Oakland, CA 94621</span>
+            </p>
+        </div>
+        
+        <!-- Ocean Wave Decor -->
+        <div class="wave-bottom">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" fill="#f9f6f0"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- About Us Section -->
+    <section class="about-section pattern-fish-scales" id="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text section-animated">
+                    <h2 class="section-title" id="about-title" data-es="Cris Las Palmas Seafood" data-en="Cris Las Palmas Seafood">Cris Las Palmas Seafood</h2>
+                    <span class="section-subtitle-container">
+                        <span class="line-small"></span>
+                        <span class="section-subtitle" id="about-subtitle" data-es="El Sabor del Mar" data-en="Taste of the Sea">Taste of the Sea</span>
+                    </span>
+                    <p id="about-p1">At Cris Las Palmas Seafood, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied.</p>
+                    <p id="about-p2">The secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.</p>
+                    <p id="about-p3">Our mission is to help you savor the moments that truly matter. Enjoy great food. Sip on a refreshing drink. And above all, unwind and feel at home. We sincerely appreciate your continued support and trust.</p>
+                </div>
+                <div class="about-images section-animated">
+                    <img id="about-img-1" src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_600/v1781621844/IMG-20260430-WA0076_bstcbv.jpg" alt="Mexican Seafood Dish" class="about-image" loading="lazy" width="400" height="350">
+                    <img id="about-img-2" src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_600/v1781621846/IMG-20260430-WA0080_ugft5z.jpg" alt="Fresh Seafood Plate" class="about-image" loading="lazy" width="400" height="350">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery-section">
+        <!-- Inverted wave for transition -->
+        <div class="wave-top">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" fill="#f9f6f0"></path>
+            </svg>
+        </div>
+        
+        <div class="container section-animated">
+            <h2 class="section-title centered" id="gallery-title" data-es="Nuestros Mariscos" data-en="Our Seafood">Our Seafood</h2>
+            <span class="section-subtitle-container centered">
+                <span class="line-small"></span>
+                <span class="section-subtitle" id="gallery-subtitle" data-es="Del Mar a tu Mesa" data-en="From Sea to Table">From Sea to Table</span>
+                <span class="line-small"></span>
+            </span>
+            <div id="gallery-container">
+                <!-- Javascript will inject gallery items here -->
+            </div>
+        </div>
+        
+        <div class="wave-bottom">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" fill="#f9f6f0"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="info-section pattern-fish-scales" id="info-section">
+        <div class="container">
+            <div class="info-box section-animated">
+                <h2 class="section-title centered" id="info-title" data-es="Visítanos" data-en="Visit Us">Visit Us</h2>
+                <span class="section-subtitle-container centered">
+                    <span class="line-small"></span>
+                    <span class="section-subtitle" id="info-subtitle" data-es="Nuestra Ubicación" data-en="Our Location">Our Location</span>
+                    <span class="line-small"></span>
+                </span>
+                
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <!-- Clock Icon -->
+                            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                        </div>
+                        <h4 data-es="Horarios" data-en="Opening Hours">Opening Hours</h4>
+                        <p id="info-hours">Monday – Saturday: 11:00 AM – 9:00 PM<br>Sunday: 1:00 PM – 7:00 PM</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <!-- Phone Icon -->
+                            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        </div>
+                        <h4 data-es="Teléfono" data-en="Phone">Phone</h4>
+                        <p id="info-phone">(510) 636-1301</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <!-- Location/Anchor Icon mix (Map Pin) -->
+                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        </div>
+                        <h4 data-es="Dirección" data-en="Address">Address</h4>
+                        <p id="info-address">6215 International Blvd, Oakland, CA 94621</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title" data-es="Contáctanos" data-en="Contact Us">Contact Us</h4>
+                    <p>
+                        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        <span id="footer-address">6215 International Blvd, Oakland, CA 94621</span>
+                    </p>
+                    <p>
+                        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        <span id="footer-phone">Phone: (510) 636-1301</span>
+                    </p>
+                    <div id="social-icons" class="social-icons">
+                        <!-- Dynamic Social Icons go here -->
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-es="Horarios" data-en="Opening Hours">Opening Hours</h4>
+                    <p>
+                        <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                        <span id="footer-hours">Monday – Saturday: 11:00 AM – 9:00 PM<br>Sunday: 1:00 PM – 7:00 PM</span>
+                    </p>
+                </div>
+            </div>
+            <div class="copyright">
+                © <span id="copyright-year"></span> Cris Las Palmas Seafood. Powered by <a href="https://menutech.xyz/" target="_blank">Menutech</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Logic Script (Preserved & Optimized) -->
+    <script>
+        const optimizeCloudinaryUrl = (url, options = {}) => {
+            if (!url || typeof url !== 'string' || !url.includes('res.cloudinary.com')) return url;
+            const [baseUrl, hash] = url.split('#');
+            if (!baseUrl.includes('/upload/')) return url;
+            const parts = baseUrl.split('/upload/');
+            let transformations = ['f_auto', 'q_auto'];
+            if (options.width) transformations.push(`w_${options.width}`);
+            if (options.height) transformations.push(`h_${options.height}`);
+            if (options.crop) transformations.push(`c_${options.crop}`);
+            const transformationString = transformations.join(',');
+            const optimizedUrl = `${parts[0]}/upload/${transformationString}/${parts[1]}`;
+            return hash ? `${optimizedUrl}#${hash}` : optimizedUrl;
+        };
+
+        const SOCIAL_ICONS = {
+            instagram: `<svg style="width:20px;height:20px;fill:currentColor" viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>`,
+            facebook: `<svg style="width:20px;height:20px;fill:currentColor" viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>`,
+        };
+
+        let currentLang = 'en'; // Default
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            document.querySelectorAll('[data-es]').forEach(el => {
+                const targetText = el.getAttribute(`data-${lang}`);
+                if (targetText) el.textContent = targetText;
+            });
+
+            // Update switch UI
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (!esBtn || !enBtn) return;
+
+            if (lang === 'es') {
+                esBtn.classList.add('active-lang');
+                enBtn.classList.remove('active-lang');
+            } else {
+                enBtn.classList.add('active-lang');
+                esBtn.classList.remove('active-lang');
+            }
+            
+            // Sync Footer Phone Translation
+            const fPhone = document.getElementById('footer-phone');
+            if (fPhone && window.MENU_TECH_STATE && window.MENU_TECH_STATE.info) {
+                fPhone.textContent = (currentLang === 'es' ? 'Teléfono: ' : 'Phone: ') + window.MENU_TECH_STATE.info.phone;
+            }
+        }
+
+        function updateUI(data) {
+            if (!data) return;
+
+            if (data.lang) applyLanguage(data.lang);
+
+            if (data.title) {
+                const navBrand = document.getElementById('nav-brand');
+                if (navBrand) navBrand.textContent = "Cris Las Palmas";
+            }
+
+            if (data.logoImg) {
+                const logo = document.getElementById('hero-logo');
+                const favicon = document.getElementById('favicon');
+                const optimizedLogo = optimizeCloudinaryUrl(data.logoImg, { width: 400 });
+                if (logo) logo.src = optimizedLogo;
+                if (favicon) favicon.href = optimizedLogo;
+            }
+
+            if (data.heroAddress !== undefined) {
+                const addr = document.getElementById('hero-address');
+                if (addr) addr.textContent = data.heroAddress;
+            }
+
+            const sections = {
+                'about-section': data.showAbout !== false,
+                'gallery-section': data.showGallery !== false,
+                'info-section': data.showInfo !== false
+            };
+            Object.keys(sections).forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.style.display = sections[id] ? '' : 'none';
+            });
+
+            // Hero Buttons Update
+            const cuid = data.cuid || '';
+            const ruid = data.ruid || '';
+
+            const ordersBtn = document.querySelector('menutech-orders');
+            if (ordersBtn) {
+                const newOrdersBtn = document.createElement('menutech-orders');
+                newOrdersBtn.setAttribute('cuid', cuid);
+                newOrdersBtn.setAttribute('ruid', ruid);
+                newOrdersBtn.setAttribute('background', '#005b96');
+                newOrdersBtn.setAttribute('color', '#ffffff');
+                newOrdersBtn.setAttribute('data-glf-cuid', cuid);
+                newOrdersBtn.setAttribute('data-glf-ruid', ruid);
+                ordersBtn.parentNode.replaceChild(newOrdersBtn, ordersBtn);
+            }
+
+            const resWrapper = document.getElementById('hero-reservations-wrapper');
+            if (resWrapper) {
+                resWrapper.style.setProperty('display', (data.showReservations !== false) ? 'inline-block' : 'none', 'important');
+                const resBtn = resWrapper.querySelector('menutech-reservations');
+                if (resBtn) {
+                    const newResBtn = document.createElement('menutech-reservations');
+                    newResBtn.setAttribute('cuid', cuid);
+                    newResBtn.setAttribute('ruid', ruid);
+                    newResBtn.setAttribute('background', '#ff6b35');
+                    newResBtn.setAttribute('color', '#ffffff');
+                    newResBtn.setAttribute('data-glf-cuid', cuid);
+                    newResBtn.setAttribute('data-glf-ruid', ruid);
+                    newResBtn.setAttribute('data-glf-reservation', 'true');
+                    resBtn.parentNode.replaceChild(newResBtn, resBtn);
+                }
+            }
+
+            if (window.glfBindButtons) window.glfBindButtons();
+
+            // Imagery
+            if (data.heroImg) {
+                const heroSection = document.getElementById('hero-section');
+                if (heroSection) heroSection.style.backgroundImage = `url('${optimizeCloudinaryUrl(data.heroImg, { width: 1200 })}')`;
+            }
+            if (data.aboutImg1) {
+                const img = document.getElementById('about-img-1');
+                if (img) img.src = optimizeCloudinaryUrl(data.aboutImg1, { width: 600 });
+            }
+            if (data.aboutImg2) {
+                const img = document.getElementById('about-img-2');
+                if (img) img.src = optimizeCloudinaryUrl(data.aboutImg2, { width: 600 });
+            }
+
+            // Info Sync
+            if (data.info) {
+                const hoursEl = document.getElementById('info-hours');
+                const phoneEl = document.getElementById('info-phone');
+                const addressEl = document.getElementById('info-address');
+
+                if (hoursEl) hoursEl.innerHTML = (data.info.hours || '').replace(/\n/g, '<br>');
+                if (phoneEl) phoneEl.textContent = data.info.phone || '';
+                if (addressEl) addressEl.textContent = data.info.address || '';
+
+                const fHours = document.getElementById('footer-hours');
+                const fPhone = document.getElementById('footer-phone');
+                const fAddress = document.getElementById('footer-address');
+                if (fHours) fHours.innerHTML = (data.info.hours || '').replace(/\n/g, '<br>');
+                if (fPhone) fPhone.textContent = (currentLang === 'es' ? 'Teléfono: ' : 'Phone: ') + (data.info.phone || '');
+                if (fAddress) fAddress.textContent = data.info.address || '';
+            }
+
+            // Social Networks
+            if (data.socials) {
+                const container = document.getElementById('social-icons');
+                if (container) {
+                    container.innerHTML = data.socials.map(s => `
+                        <a href="${s.url}" target="_blank" aria-label="${s.platform}">
+                            ${SOCIAL_ICONS[s.platform] || ''}
+                        </a>
+                    `).join('');
+                }
+            }
+
+            // Gallery (Seafood layout)
+            if (data.gallery) {
+                const container = document.getElementById('gallery-container');
+                if (container) {
+                    container.innerHTML = data.gallery.map(img => `
+                        <div class="gallery-item">
+                            <img src="${optimizeCloudinaryUrl(img, { width: 400, height: 400, crop: 'fill' })}" class="gallery-img" loading="lazy" width="400" height="400" alt="Mariscos Frescos">
+                        </div>
+                    `).join('');
+                }
+            }
+
+            // Dynamic Titles
+            if (data.titles) {
+                Object.keys(data.titles).forEach(id => {
+                    const el = document.getElementById(id);
+                    if (el) el.textContent = data.titles[id];
+                });
+            }
+
+            if (data.paragraphs && data.paragraphs.about) {
+                const segments = data.paragraphs.about.split('\n\n');
+                ['about-p1', 'about-p2', 'about-p3'].forEach((id, index) => {
+                    const el = document.getElementById(id);
+                    if (el) {
+                        const seg = segments[index] || "";
+                        el.textContent = seg;
+                        el.style.display = seg.trim() === "" ? "none" : "";
+                    }
+                });
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const yearEl = document.getElementById('copyright-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            if (window.MENU_TECH_STATE) {
+                updateUI(window.MENU_TECH_STATE);
+            }
+
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (esBtn) esBtn.addEventListener('click', () => applyLanguage('es'));
+            if (enBtn) enBtn.addEventListener('click', () => applyLanguage('en'));
+        });
+
+        window.addEventListener('message', (event) => {
+            if (event.data && event.data.type === 'UPDATE_CONTENT') {
+                updateUI(event.data.data);
+            }
+        });
+
+        // Navbar Logic
+        const navbar = document.querySelector('.navbar');
+        const navbarToggler = document.getElementById('navbar-toggler');
+        const navMenu = document.getElementById('nav-menu');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        navbarToggler.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icons = navbarToggler.querySelectorAll('.toggler-icon');
+            if (navMenu.classList.contains('active')) {
+                icons[0].style.transform = 'rotate(45deg) translate(6px, 6px)';
+                icons[1].style.opacity = '0';
+                icons[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+            } else {
+                icons.forEach(icon => {
+                    icon.style.transform = 'none';
+                    icon.style.opacity = '1';
+                });
+            }
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!navbarToggler.contains(e.target) && !navMenu.contains(e.target)) {
+                navMenu.classList.remove('active');
+                const icons = navbarToggler.querySelectorAll('.toggler-icon');
+                icons.forEach(icon => {
+                    icon.style.transform = 'none';
+                    icon.style.opacity = '1';
+                });
+            }
+        });
+
+        document.querySelectorAll('.nav-link').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if(href.startsWith('#')) {
+                    e.preventDefault();
+                    navMenu.classList.remove('active');
+                    const icons = navbarToggler.querySelectorAll('.toggler-icon');
+                    icons.forEach(i => { i.style.transform = 'none'; i.style.opacity = '1'; });
+                    
+                    const target = document.querySelector(href);
+                    if (target) {
+                        const headerOffset = 80;
+                        const elementPosition = target.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: "smooth"
+                        });
+                    }
+                }
+            });
+        });
+
+        // Scroll Animations
+        const observerOptions = { root: null, rootMargin: '0px', threshold: 0.15 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeInUp 0.8s ease-out forwards';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.section-animated').forEach(el => {
+            el.style.opacity = '0';
+            observer.observe(el);
+        });
+
+    </script>
+</body>
+</html>
